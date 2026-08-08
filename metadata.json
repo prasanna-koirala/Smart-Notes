@@ -1,0 +1,11 @@
+{
+  "name": "Smart Notes",
+  "description": "An intelligent note-taking application that summarizes long notes, extracts key points and formulas using Gemini AI, and helps manage your academic schedule.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
